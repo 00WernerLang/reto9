@@ -1,0 +1,6 @@
+@reto9_HostAddress = http://localhost:5202
+
+GET {{reto9_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
